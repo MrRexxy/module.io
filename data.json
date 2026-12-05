@@ -177,6 +177,13 @@
       "ver": "V14.0.2.0",
       "desc": "Modem Wi Fi Flash Jika Wi Fi & Data Seluler Anda Bermasalah/Tidak Tersedia",
       "url": "https://github.com/MrRexxy/Modem-Wi-Fi-Redmi-9T"
+    },
+    {
+      "name": "Lime-NVDATA",
+      "cat" : "nvdata",
+      "ver": "global",
+      "desc": "File Fix NvData Corrupted & Fix Imei Redmi 9T",
+      "url": "https://github.com/MrRexxy/eng-qcn-lime-nvdata-corrup-file/releases/tag/lime-nvdata"
     }
   ]
 }
