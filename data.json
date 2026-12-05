@@ -184,6 +184,13 @@
       "ver": "global",
       "desc": "File Fix NvData Corrupted & Fix Imei Redmi 9T",
       "url": "https://github.com/MrRexxy/eng-qcn-lime-nvdata-corrup-file/releases/tag/lime-nvdata"
+    },
+    {
+      "name": "prog firehose",
+      "cat": "prog_firehose_ddr",
+      "ver": "global",
+      "desc": "File Firehose NoAuth",
+      "file": "file/prog_firehose_ddr.elf"
     }
   ]
 }
